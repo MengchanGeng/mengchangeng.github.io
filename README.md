@@ -1,7 +1,5 @@
 # Mengchan Geng — Mathematics
 
-Personal academic homepage, ready for GitHub Pages.
-
 ## Publish
 
 Upload all files in this folder to the root of a new GitHub repository. In Settings → Pages, select **Deploy from a branch**, choose **main** and **/(root)**, then save. The empty `.nojekyll` file ensures the HTML and assets are served directly.
